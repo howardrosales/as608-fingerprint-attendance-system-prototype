@@ -1,5 +1,7 @@
 # AS608 Fingerprint Attendance System Prototype
 
+**Live Interactive 3D Walkthrough:** https://howardrosales.github.io/as608-fingerprint-attendance-system-prototype/
+
 A hardware-to-web biometric attendance prototype bridging an Arduino Nano and AS608 optical fingerprint sensor with a Python serial interceptor, SQLite database, and Streamlit web interface.
 
 ![Breadboard Wiring Diagram](diagram.png)
