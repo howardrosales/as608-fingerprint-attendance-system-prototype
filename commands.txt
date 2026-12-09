@@ -1,0 +1,33 @@
+AS608:
+VCC - V5
+GND - GND
+TXD - D6 (BLACK)
+RXD - D9 (YELLOW)
+
+
+
+D2 - GREEN
+D3 - RED
+D12 - BUZZER
+
+
+
+COMMANDS:
+uv run streamlit run app.py (run website)
+
+ls /dev/ttyUSB* /dev/ttyACM* 2>/dev/null (check available serial ports)
+
+uv run main.py [port; e.g., /dev/ttyUSB0]
+
+
+DELETE AS608 MEMORY:
+uint8_t status = finger.emptyDatabase();
+
+if (status == FINGERPRINT_OK) {
+  Serial.println("All fingerprints deleted!");
+} else {
+  Serial.print("Failed to clear database. Error code: 0x");
+  Serial.println(status, HEX);
+}
+
+

@@ -1,0 +1,10 @@
+[project]
+name = "attendance-system"
+version = "0.1.0"
+description = "Biometric attendance prototype: firmware interceptor (main.py) + Streamlit UI (app.py)"
+requires-python = ">=3.10"
+dependencies = [
+    "pyserial>=3.5",
+    "streamlit>=1.30",
+    "pandas>=2.0",
+]
